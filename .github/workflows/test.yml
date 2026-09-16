@@ -1,0 +1,26 @@
+name: offline checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - name: Check out candidate
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Show interpreter
+        run: python3 --version
+      - name: Validate synthetic walkthrough
+        run: python3 samples/validate_trace.py
+      - name: Run offline regression checks
+        run: python3 -m unittest discover -s tests -v

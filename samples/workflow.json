@@ -1,0 +1,90 @@
+{
+  "synthetic": true,
+  "scenario": "Fictional freshness label for a status card",
+  "candidate": "synthetic-revision-02",
+  "scope": ["read fictional inputs", "propose freshness-label patch"],
+  "events": [
+    {
+      "at": "2026-09-15T09:00:00Z",
+      "phase": "requirement",
+      "actor": "operator",
+      "candidate": "synthetic-revision-02",
+      "status": "passed",
+      "evidence": "Fictional requirement: show fresh, stale, or unknown based on input timestamp."
+    },
+    {
+      "at": "2026-09-15T09:05:00Z",
+      "phase": "scope_approval",
+      "actor": "operator",
+      "candidate": "synthetic-revision-02",
+      "status": "passed",
+      "evidence": "Illustrative authorization to inspect fictional inputs and propose the bounded patch."
+    },
+    {
+      "at": "2026-09-15T09:20:00Z",
+      "phase": "review",
+      "actor": "reviewer",
+      "candidate": "synthetic-revision-02",
+      "status": "passed",
+      "evidence": "Invented review result: missing timestamp has an explicit unknown state."
+    },
+    {
+      "at": "2026-09-15T09:25:00Z",
+      "phase": "tests",
+      "actor": "verifier",
+      "candidate": "synthetic-revision-02",
+      "status": "passed",
+      "evidence": "Illustrative test result for fresh, stale, and absent timestamps; no actual application test was run."
+    },
+    {
+      "at": "2026-09-15T09:30:00Z",
+      "phase": "release_approval",
+      "actor": "operator",
+      "candidate": "synthetic-revision-02",
+      "status": "passed",
+      "evidence": "Fictional operator approves this exact candidate for the illustrative release."
+    },
+    {
+      "at": "2026-09-15T09:35:00Z",
+      "phase": "deployment_verification",
+      "actor": "verifier",
+      "candidate": "synthetic-revision-02",
+      "observed_revision": "synthetic-revision-01",
+      "status": "blocked",
+      "evidence": "Invented mismatch: the observed artifact is not the approved candidate."
+    },
+    {
+      "at": "2026-09-15T09:36:00Z",
+      "phase": "containment",
+      "actor": "operator",
+      "candidate": "synthetic-revision-02",
+      "status": "passed",
+      "evidence": "Illustrative hold: keep the prior accepted version and correct artifact selection."
+    },
+    {
+      "at": "2026-09-15T09:45:00Z",
+      "phase": "deployment_verification",
+      "actor": "verifier",
+      "candidate": "synthetic-revision-02",
+      "observed_revision": "synthetic-revision-02",
+      "status": "passed",
+      "evidence": "Illustrative corrected artifact check; the reviewed candidate itself is unchanged."
+    },
+    {
+      "at": "2026-09-15T09:50:00Z",
+      "phase": "live_verification",
+      "actor": "verifier",
+      "candidate": "synthetic-revision-02",
+      "status": "passed",
+      "evidence": "Fictional behavior observation matches expectations; no live endpoint was contacted."
+    },
+    {
+      "at": "2026-09-15T10:00:00Z",
+      "phase": "monitoring",
+      "actor": "verifier",
+      "candidate": "synthetic-revision-02",
+      "status": "passed",
+      "evidence": "Fictional follow-up observation for this candidate and time only."
+    }
+  ]
+}

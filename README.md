@@ -3,10 +3,35 @@
 A sanitized engineering case study about keeping AI-assisted changes tied to
 explicit scope, reviewable evidence, and an accountable operator.
 
-**Status:** local publication candidate. The production source remains private.
+**Public case study.** The production source remains private.
 The walkthrough below is entirely synthetic: its dates, revisions, actors,
 results, and failure are illustrative, not a record of a production deployment.
 No measured business, reliability, or productivity outcome is claimed.
+
+## Walkthrough · Catching the wrong revision
+
+A reviewer approves revision 02 of a fictional status card. The verifier
+sees revision 01. Even if the card looks right, testing it would tell us
+nothing about the approved change.
+
+```mermaid
+flowchart TD
+    A[Approved revision 02] --> B{Observed revision?}
+    B -->|01| C[Hold promotion]
+    C --> D[Correct artifact selection]
+    D --> B
+    B -->|02| E[Check fresh, stale and unknown labels]
+```
+
+The operator keeps the prior version in place and corrects the selection.
+Only after the verifier sees revision 02 can the label checks count toward
+that release. Run the [synthetic trace](samples/workflow.json) locally:
+
+```console
+$ python3 samples/validate_trace.py
+Synthetic trace valid: ordered gates, candidate continuity, and containment checked.
+No production deployment or live system was verified.
+```
 
 ## The operational problem
 
